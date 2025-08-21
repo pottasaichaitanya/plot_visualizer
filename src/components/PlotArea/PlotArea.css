@@ -1,0 +1,32 @@
+.plot-area-container {
+  width: 100%;
+  max-width:60%; /* limit max width */
+  margin: 2rem auto; /* center horizontally */
+  padding: 1.5rem;
+  background: #f9f9fb;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  
+}
+
+.plot-area-container h1 {
+  text-align: center;
+  font-size: 1.8rem;
+  color: #333;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.recharts-responsive-container {
+  margin-top: 1rem;
+}
+
+/* Tooltip styling */
+.recharts-tooltip-wrapper {
+  background: white !important;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 6px 10px;
+  font-size: 0.9rem;
+  color: #444;
+}

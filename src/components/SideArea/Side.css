@@ -1,0 +1,36 @@
+input[type="range"] {
+  width: 180px;
+  margin: 8px 0;
+  accent-color: #8884d8;
+  background: transparent;
+  height: 2px;
+}
+input[type="range"]:focus {
+  outline: none;
+  accent-color: #4f46e5;
+}
+.plot-parameters {
+  display: flex;
+  flex-direction: column;
+  margin: 30px;
+  padding: 20px;
+  background-color: azure;
+}
+select {
+  padding: 6px 12px;
+  border: 1px solid #8884d8;
+  border-radius: 4px;
+  background: #f8f8ff;
+  font-size: 1rem;
+  color: #333;
+  margin-bottom: 10px;
+  outline: none;
+  transition: border 0.2s;
+}
+select:focus {
+  border-color: #4f46e5;
+  background: #eef2ff;
+}
+.range-inputs {
+  margin-top: 1em;
+}
